@@ -22,6 +22,7 @@ resource "aws_instance" "Instance" {
 	}
 	root_block_device {
 		delete_on_termination = local.InstanceEbsDeleteOnTermination
+		volume_size = local.InstanceEbsVolumeSize
 		volume_type = local.InstanceEbsVolumeType
 	}
 	timeouts {

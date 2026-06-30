@@ -14,6 +14,7 @@ locals {
 	IamRoleName = "${local.Preamble}-iam-role-${local.Region}"
 	InstanceDisableApiTermination = false
 	InstanceEbsDeleteOnTermination = true
+	InstanceEbsVolumeSize = "30"
 	InstanceEbsVolumeType = "gp2"
 	InstanceId = var.InstanceId
 	InstanceInstanceInitiatedShutdownBehavior = "stop"
