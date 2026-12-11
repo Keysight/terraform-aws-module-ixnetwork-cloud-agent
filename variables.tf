@@ -1,5 +1,5 @@
 variable "AmiName" {
-	default = "Ixia_Cloud_Test_Appliance_26.6.2610.28-us-east-1-20261106-140527-prod-nqoib5holinoe"
+	default = "Ixia_Cloud_Test_Appliance_26.6.2610.28-prod-nqoib5holinoe"
 	description = "AMI name used for deploying instances"
 	type = string
 }
