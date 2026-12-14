@@ -1,5 +1,5 @@
 variable "AmiName" {
-	default = "Ixia_Cloud_Test_Appliance_26.3.0.512-prod-nqoib5holinoe"
+	default = "Ixia_Cloud_Test_Appliance_26.6.2610.28-prod-nqoib5holinoe"
 	description = "AMI name used for deploying instances"
 	type = string
 }
@@ -129,7 +129,7 @@ variable "UserProjectTag" {
 }
 
 variable "Version" {
-	default = "26.3.1"
+	default = "26.6.0"
 	description = "Versioning of the application using the deployment"
 	type = string
 }
